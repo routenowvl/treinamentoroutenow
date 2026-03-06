@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Treinamento Route Now — Vídeos</title>
+  <style>
+    :root{
+      --ink:#0f172a;
+      --muted:#475569;
+      --brand:#0b1c53;
+      --line:#e7eaf0;
+      --bg:#ffffff;
+      --wrap:1180px;
+      --sidebar-w:280px;
+      --header-h:72px;
+      --radius:14px;
+    }
+
+    *{ box-sizing:border-box }
+    html{ scroll-behavior:smooth }
+    body{
+      margin:0;
+      color:var(--ink);
+      font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;
+      background:var(--bg);
+    }
+
+    .site-header{
+      position:sticky; top:0; z-index:1000;
+      background:#fff;
+      border-bottom:1px solid rgba(15,23,42,.08);
+      box-shadow:0 10px 28px rgba(15,23,42,.10), 0 2px 0 rgba(15,23,42,.02);
+      backdrop-filter:saturate(140%) blur(6px);
+    }
+    .header-inner{
+      height:var(--header-h);
+      display:flex; align-items:center;
+      margin:0 auto; max-width:var(--wrap);
+      padding:0 16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      text-decoration:none; color:var(--ink);
+      font-weight:800; letter-spacing:.3px;
+    }
+    .brand-logo{ height:40px; margin-right:8px; vertical-align:middle }
+    .brand strong{ font-size:1.2rem; vertical-align:middle }
+
+    .page{
+      padding:20px 16px;
+      min-width:0;
+    }
+    .content{
+      max-width:900px;
+      margin:0 auto;
+      min-width:0;
+    }
+
+    .content{
+      max-width:900px;
+      margin:0 auto;
+      min-width:0;
+    }
+
+    .hero{
+      padding:28px 0 16px;
+      border-bottom:1px solid var(--line);
+      margin-bottom:10px;
+      text-align:center;
+    }
+    .hero h1{
+      font-size:clamp(28px,3.6vw,44px);
+      line-height:1.15; margin:0 0 10px;
+    }
+    .hero p{
+      max-width:72ch;
+      margin:0 auto;
+      color:var(--muted);
+      font-size:18px;
+    }
+
+    .section{ padding:6px 0 }
+    .section-title{
+      position:sticky; top:var(--header-h);
+      background:#fff; z-index:2;
+      border-bottom:1px solid var(--line);
+      padding:14px 0; margin:0 0 18px;
+      font-size:clamp(22px,2.2vw,28px); font-weight:900; color:var(--brand);
+      text-align:center; letter-spacing:.2px;
+    }
+
+    .topic{ padding:18px 0; border-bottom:1px solid var(--line) }
+    .topic:last-child{ border-bottom:0 }
+
+    
+    .yt-grid{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:18px;
+      max-width:1000px;
+      margin:0 auto;
+    }
+
+    .yt-card{
+      background:linear-gradient(180deg,#ffffff 0%, #fbfdff 100%);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:16px 16px 14px;
+      box-shadow:0 10px 26px rgba(15,23,42,.08);
+      scroll-margin-top:100px;
+    }
+
+    .yt-title{
+      margin:0 0 10px 0;
+      text-align:center;
+      font-weight:900;
+      font-size:18px;
+      color:var(--ink);
+    }
+
+    .yt-desc{
+      margin:0 0 12px;
+      text-align:center;
+      color:var(--muted);
+      font-size:14px;
+      line-height:1.6;
+    }
+
+    .yt-embed{
+      width:100%;
+      aspect-ratio:16 / 9;
+      border-radius:14px;
+      overflow:hidden;
+      border:1px solid var(--line);
+      background:#000;
+      box-shadow:0 12px 28px rgba(15,23,42,.08);
+    }
+
+    .yt-embed iframe{
+      width:100%;
+      height:100%;
+      border:0;
+      display:block;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:24px 0; color:#6b7280; font-size:14px; text-align:center;
+      margin-top:28px;
+    }
+
+    @media (max-width:900px){
+      .yt-grid{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#topo" class="brand">
+        <img src="logo.jpg" alt="Logo VIA GROUP" class="brand-logo" />
+        <strong>Treinamento Route Now</strong>
+      </a>
+    </div>
+  </header>
+
+  <div id="topo"></div>
+
+  <div class="page">
+
+    <main class="content">
+      <section class="hero">
+        <h1>Vídeos - Treinamento Route Now</h1><br>
+      </section>
+
+      <section id="route-now-videos" class="section">
+
+
+        <div class="yt-grid">
+          <article class="yt-card" id="video-1">
+            <h3 class="yt-title">1º - Apresentação Route Now</h3>
+            <p class="yt-desc">Visão geral da plataforma e introdução ao fluxo de utilização.</p><br>
+            <div class="yt-embed">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/NLrT47pVoL0?rel=0&modestbranding=1"
+                title="Apresentação Route Now"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+
+          <article class="yt-card" id="video-2">
+            <h3 class="yt-title">2º - Ferramentas do sistema</h3>
+            <p class="yt-desc">Principais recursos disponíveis e como navegar pelas funções do sistema.</p>
+            <div class="yt-embed">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/qOhkltHjJU8?rel=0&modestbranding=1"
+                title="Ferramentas do sistema"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+
+          <article class="yt-card" id="video-3">
+            <h3 class="yt-title">3º - Tipos de KM's e ocorrências</h3>
+            <p class="yt-desc">Explicação dos tipos de quilômetros e da lógica das ocorrências operacionais.</p>
+            <div class="yt-embed">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/wENE0TXCTIw?rel=0&modestbranding=1"
+                title="Tipos de KM's e ocorrências"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+
+          <article class="yt-card" id="video-4">
+            <h3 class="yt-title">4º - Encerramento de rotas</h3>
+            <p class="yt-desc">Passo a passo do processo de encerramento e pontos de atenção no fluxo.</p>
+            <div class="yt-embed">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/Xz5Dj1zHkMU?rel=0&modestbranding=1"
+                title="Encerramento de rotas"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+
+          <article class="yt-card" id="video-5">
+            <h3 class="yt-title">5º - Como realizar uma auditoria</h3>
+            <p class="yt-desc">Orientações práticas para análise, conferência e auditoria dentro do Route Now.</p>
+            <div class="yt-embed">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/3YJUiQ4x0PM?rel=0&modestbranding=1"
+                title="Como realizar uma auditoria"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        © <span id="year"></span> VIA Group — Portal de Treinamento
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      function ready(fn) {
+        if (document.readyState !== 'loading') fn();
+        else document.addEventListener('DOMContentLoaded', fn);
+      }
+
+      ready(function () {
+        var yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        var sections = Array.prototype.slice.call(document.querySelectorAll('.yt-card'));
+        var links = Array.prototype.slice.call(document.querySelectorAll('.side-link'));
+
+        function findLinkById(id) {
+          if (!id) return null;
+          var safe = String(id).replace(/([\\\]\\])/g, '\\$1');
+          return document.querySelector('.side-link[href="#' + safe + '"]');
+        }
+
+        function setActive(id) {
+          var link = findLinkById(id);
+          if (!link) return;
+          links.forEach(function (l) { l.classList.remove('active'); });
+          link.classList.add('active');
+        }
+
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              setActive(e.target.id);
+            });
+          }, { rootMargin: '-35% 0px -55% 0px', threshold: [0.2, 0.5, 0.8] });
+
+          sections.forEach(function (s) { if (s.id) io.observe(s); });
+        }
+
+        if (sections[0]) setActive(sections[0].id);
+      });
+    })();
+  </script>
+</body>
+</html>
